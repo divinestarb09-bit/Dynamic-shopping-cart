@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic shopping cart</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="products-section">
+            <h2>our products</h2>
+            <div class="product-card" data-id="1" data-name="wireless mouse" data-price="25">
+                <h3>wireeless mouse</h3>
+                <p></price:25></p>
+                <button class="add-to-cart-btn">add to cart</button>
+            </div>
+            <div class="product-card" data-id="2" data-name="mechanical keyboard" data-price="75">
+                <h3>mechanical keyboard</h3>
+                <p>price:75</p>
+                <button class="add-to-cart-button">add to cart</button>
+            </div>    
+            <div class="product-card" data-is="3" data-name="school bag" data-price="100">
+                <h3>school bag</h3>
+                <p>price=100</p>
+                <button class="add-to-cart">add to cart</button>
+            </div>
+            <div class="product-card" data-id="4" data name="shoe" data price="90">
+                <h3>shoe</h3>
+                <p>price:90</p> 
+                <button class="add-to-cart">add to cart</button>
+            </div>
+        <section class="cart-section">
+            <h2>your shopping cart</h2>
+            <ul id="cart-items-list">
+                <p class="empty-msg">your cart is empty.</p>
+            </ul>
+            <div class="cart-total">
+                <h3>total:$<span id="total-price">0</span></h3>   
+            </div>
+        </section>
+
+
+
+
+    </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
